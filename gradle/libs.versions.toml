@@ -1,7 +1,7 @@
 [versions]
 blek = "2.0.0-beta12"  # https://github.com/nordicsemi/Kotlin-BLE-Library
 ble = "2.11.0"         # https://github.com/nordicsemi/Android-BLE-Library
-dfu = "2.12.0"         # https://github.com/nordicsemi/Android-DFU-Library
+dfu = "2.12.1"         # https://github.com/nordicsemi/Android-DFU-Library
 log = "2.6.1"          # https://github.com/nordicsemi/nRF-Logger-API
 util = "1.2.0"         # https://github.com/nordicsemi/Kotlin-Util-Library
 mesh = "1.9.0"         # https://github.com/nordicsemi/Kotlin-Mesh-Library
